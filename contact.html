@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>Contact Us | IPO360</title>
+    <meta content="Contact IPO360, IPO360, Advertise with IPO360, Feedback" name="keywords" />
+    <meta content="Get in touch with Team IPO360 for any queries, feedback, or advertising opportunities." name="description" />
+    
+    <meta name="csrf-token" content="sRn5p70NcTdLbNgKh5oqqOL1hG3AwFWJo0mGMdAq">
+    <link rel="icon" type="image/x-icon" href="https://www.ipo360.in/assets/user/img/favicon.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        primary: '#0f172a',
+                        brand: { DEFAULT: '#0d6efd', 50: '#eff6ff', 100: '#dbeafe', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8' },
+                        success: '#16a34a',
+                        danger: '#dc2626',
+                        slate: { 850: '#1e293b', 900: '#0f172a' }
+                    },
+                    animation: {
+                        'blob': 'blob 10s infinite',
+                        'shimmer': 'shimmer 2.5s infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        shimmer: {
+                            '100%': { transform: 'translateX(100%)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { 
+            background-color: #f8fafc;
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 24px 24px;
+            padding-bottom: 70px; /* Space for mobile nav */
+        }
+        @media (min-width: 768px) { body { padding-bottom: 0; } }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        /* Form Error Styling */
+        .error { color: #ef4444; font-size: 0.75rem; margin-top: 0.35rem; display: block; font-weight: 600; animation: slideDown 0.2s ease-out; }
+        input.error, textarea.error { border-color: #fca5a5 !important; background-color: #fef2f2 !important; box-shadow: 0 0 0 3px rgba(254, 226, 226, 0.5) !important; }
+        @keyframes slideDown { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="font-sans text-slate-800 antialiased selection:bg-brand-100 selection:text-brand-700 relative min-h-screen overflow-x-hidden">
+
+    <a href="https://chat.whatsapp.com/KYewBHJ8J2mDHb16jhfa6l" target="_blank" class="block bg-success hover:bg-green-700 transition-colors py-2 text-center px-4 overflow-hidden relative z-50">
+        <div class="text-xs font-bold text-white flex items-center justify-center gap-2">
+            <i class="fab fa-whatsapp text-sm"></i>
+            <span class="hidden md:inline">Join our Whatsapp community for Daily updates on IPOs & Pre-IPOs</span>
+            <span class="md:hidden">Join Whatsapp for Daily IPO Updates</span>
+        </div>
+    </a>
+
+    <nav class="sticky top-0 z-40 glass-effect border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-14 md:h-16">
+                <div class="flex items-center gap-6">
+                    <a href="https://www.ipo360.in" class="flex-shrink-0">
+                        <img class="h-6 md:h-8 w-auto" src="https://www.ipo360.in/assets/user/img/logo.png" alt="IPO360" onerror="this.src='https://via.placeholder.com/120x40?text=IPO360'">
+                    </a>
+                    <div class="hidden lg:flex items-center space-x-1">
+                        <a href="#" class="px-3 py-2 text-[15px] font-medium text-slate-600 hover:text-brand hover:bg-brand-50 rounded-md transition-colors">Home</a>
+                        <a href="#" class="px-3 py-2 text-[15px] font-medium text-slate-600 hover:text-brand hover:bg-brand-50 rounded-md transition-colors">Dashboard</a>
+                        <a href="#" class="px-3 py-2 text-[15px] font-medium text-slate-600 hover:text-brand hover:bg-brand-50 rounded-md transition-colors">Pre-IPO</a>
+                        <a href="#" class="px-3 py-2 text-[15px] font-medium text-slate-600 hover:text-brand hover:bg-brand-50 rounded-md transition-colors">BRLM Tracker</a>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center gap-4 w-full max-w-sm justify-end">
+                    <div class="relative w-full max-w-xs">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                            <i class="fas fa-search text-slate-400 text-sm"></i>
+                        </div>
+                        <input type="text" id="desktopSearch" placeholder="Search Companies..." class="block w-full pl-9 pr-3 py-2 border border-slate-200 rounded-full text-sm bg-slate-50 focus:outline-none focus:ring-2 focus:ring-brand focus:border-transparent transition-all shadow-sm">
+                    </div>
+                    <a href="https://www.ipo360.in/login" class="px-5 py-2 text-sm font-bold bg-primary text-white rounded-full hover:bg-slate-800 transition shadow-md whitespace-nowrap">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="absolute top-[10%] left-[-10%] w-[400px] h-[400px] rounded-full bg-brand-100 blur-[80px] opacity-70 animate-blob pointer-events-none z-0"></div>
+    <div class="absolute top-[40%] right-[-10%] w-[500px] h-[500px] rounded-full bg-blue-200 blur-[100px] opacity-60 animate-blob pointer-events-none z-0" style="animation-delay: 2s;"></div>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-16 relative z-10">
+        
+        <nav class="flex text-xs font-bold text-slate-400 mb-6 uppercase tracking-wider">
+            <a href="https://www.ipo360.in" class="hover:text-brand transition">Home</a>
+            <span class="mx-2">/</span>
+            <span class="text-brand">Contact Us</span>
+        </nav>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+            
+            <div class="flex flex-col justify-center pt-2">
+                <h1 class="text-4xl md:text-5xl font-black text-primary tracking-tight mb-4">
+                    Let's Connect.
+                </h1>
+                <p class="text-base md:text-lg text-slate-600 mb-8 leading-relaxed max-w-lg">
+                    Email us or complete the form to learn how we can get you started with your IPO journey!
+                </p>
+
+                <a href="mailto:info@ipo360.in" class="inline-flex items-center gap-3 text-lg md:text-xl font-bold text-brand hover:text-brand-700 transition-colors mb-12 group w-fit">
+                    <div class="w-12 h-12 rounded-full bg-brand-50 flex items-center justify-center group-hover:bg-brand-100 transition-colors">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    info@ipo360.in
+                </a>
+
+                <div class="flex flex-col sm:flex-row gap-6">
+                    <div class="flex-1 bg-white rounded-2xl p-5 shadow-sm border border-slate-200 hover:shadow-md transition-shadow group">
+                        <div class="w-10 h-10 rounded-lg bg-orange-50 text-orange-500 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-comment-dots text-lg"></i>
+                        </div>
+                        <h6 class="text-[15px] font-bold text-primary mb-2">Feedback & Suggestions</h6>
+                        <p class="text-sm text-slate-500 leading-relaxed">
+                            We value your feedback and are continuously working to improve IPO360. Your input is crucial in shaping us.
+                        </p>
+                    </div>
+
+                    <div class="flex-1 bg-white rounded-2xl p-5 shadow-sm border border-slate-200 hover:shadow-md transition-shadow group">
+                        <div class="w-10 h-10 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-bullhorn text-lg"></i>
+                        </div>
+                        <h6 class="text-[15px] font-bold text-primary mb-2">Advertise with us</h6>
+                        <p class="text-sm text-slate-500 leading-relaxed">
+                            For advertising opportunities, reach out to showcase your brand to IPO enthusiasts with customized solutions!
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative">
+                <div class="absolute inset-0 bg-gradient-to-r from-brand-100 to-blue-200 blur-2xl transform scale-105 opacity-50 -z-10 rounded-[2rem]"></div>
+                
+                <div class="bg-white/80 backdrop-blur-2xl rounded-[2rem] shadow-xl border border-white/60 p-6 sm:p-10 relative">
+                    <h2 class="text-2xl md:text-3xl font-black text-primary mb-2">Get in Touch!</h2>
+                    <p class="text-sm text-slate-500 font-medium mb-8">We're here to help! Fill out the form below.</p>
+
+                    <form action="https://www.ipo360.in/contact-email" method="POST" id="contact-form" class="space-y-5">
+                        <input type="hidden" name="_token" value="sRn5p70NcTdLbNgKh5oqqOL1hG3AwFWJo0mGMdAq">
+                        <input type="hidden" name="_method" value="POST">
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="name" class="block text-xs font-bold text-slate-700 mb-1.5 ml-1">Your Name <span class="text-brand">*</span></label>
+                                <div class="relative group/input">
+                                    <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                                        <i class="fas fa-user text-slate-400 group-focus-within/input:text-brand transition-colors"></i>
+                                    </div>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe"
+                                        class="block w-full pl-11 pr-4 py-3 bg-white/80 border border-slate-200 rounded-xl text-[15px] font-medium text-slate-900 placeholder-slate-400 focus:bg-white focus:outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition-all shadow-sm">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="contact" class="block text-xs font-bold text-slate-700 mb-1.5 ml-1">Your Contact <span class="text-brand">*</span></label>
+                                <div class="relative group/input">
+                                    <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                                        <i class="fas fa-phone text-slate-400 group-focus-within/input:text-brand transition-colors"></i>
+                                    </div>
+                                    <input type="number" id="contact" name="phone" required placeholder="Phone Number"
+                                        class="block w-full pl-11 pr-4 py-3 bg-white/80 border border-slate-200 rounded-xl text-[15px] font-medium text-slate-900 placeholder-slate-400 focus:bg-white focus:outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition-all shadow-sm [&::-webkit-inner-spin-button]:appearance-none">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-xs font-bold text-slate-700 mb-1.5 ml-1">Your Email <span class="text-brand">*</span></label>
+                            <div class="relative group/input">
+                                <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                                    <i class="fas fa-envelope text-slate-400 group-focus-within/input:text-brand transition-colors"></i>
+                                </div>
+                                <input type="email" id="email" name="email" required placeholder="name@example.com"
+                                    class="block w-full pl-11 pr-4 py-3 bg-white/80 border border-slate-200 rounded-xl text-[15px] font-medium text-slate-900 placeholder-slate-400 focus:bg-white focus:outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition-all shadow-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-xs font-bold text-slate-700 mb-1.5 ml-1">Message <span class="text-brand">*</span></label>
+                            <div class="relative group/input">
+                                <div class="absolute top-3.5 left-0 pl-4 flex items-start pointer-events-none">
+                                    <i class="fas fa-comment-alt text-slate-400 group-focus-within/input:text-brand transition-colors mt-0.5"></i>
+                                </div>
+                                <textarea id="message" name="message" required placeholder="How can we help you?" rows="4"
+                                    class="block w-full pl-11 pr-4 py-3 bg-white/80 border border-slate-200 rounded-xl text-[15px] font-medium text-slate-900 placeholder-slate-400 focus:bg-white focus:outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition-all shadow-sm resize-none"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="pt-2">
+                            <button id="contact-button-form" type="submit" class="w-full flex justify-center items-center gap-2 py-3.5 px-4 border border-transparent rounded-xl shadow-[0_4px_14px_rgba(13,110,253,0.25)] text-[15px] font-bold text-white bg-gradient-to-r from-brand to-brand-600 hover:from-brand-600 hover:to-brand focus:outline-none focus:ring-4 focus:ring-brand/30 hover:-translate-y-0.5 transition-all duration-300 relative overflow-hidden group/btn">
+                                <div class="absolute inset-0 -translate-x-full group-hover/btn:animate-[shimmer_2.5s_infinite] bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
+                                <span class="relative">Send Message</span>
+                                <i class="fas fa-paper-plane text-xs relative ml-1"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer class="bg-primary text-slate-400 py-10 border-t border-slate-800 hidden md:block relative z-20 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h4 class="text-white text-xl font-black mb-4">IPO360</h4>
+                    <p class="text-sm leading-relaxed mb-4">One-stop destination for all your IPO needs. Get reliable, accurate, and timely information for all the IPOs in India.</p>
+                    <div class="flex gap-2">
+                        <a href="https://x.com/IPO360VE" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand hover:text-white transition text-lg"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.instagram.com/ipo360.in?igsh=MWRnY2k1N2ltenJheA==" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand hover:text-white transition text-lg"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@ipo360yt?si=RXXxAznvyr7sEDkU" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-red-600 hover:text-white transition text-lg"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.facebook.com/people/IPO360in/61583385234833/" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-brand hover:text-white transition text-lg"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div></div> 
+                <div>
+                    <h5 class="text-white text-sm font-bold mb-4 uppercase tracking-wider">Quick Links</h5>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="https://www.ipo360.in/ipo" class="hover:text-brand transition">IPO Dashboard</a></li>
+                        <li><a href="https://www.ipo360.in/education" class="hover:text-brand transition">Education</a></li>
+                        <li><a href="https://www.ipo360.in/allocate" class="hover:text-brand transition">Allocate Funds</a></li>
+                        <li><a href="https://www.ipo360.in/disclaimer-and-privacy-statement" class="hover:text-brand transition">Disclaimer & Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-6 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-xs">
+                <p>&copy; 2026 ipo360.in, All Rights Reserved.</p>
+                <p>Developed By <a href="https://jayinnovations.com" class="text-brand hover:underline">JAY Innovations</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="md:hidden fixed bottom-0 w-full bg-white border-t border-slate-200 z-50 pb-safe shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+        <div class="flex justify-around items-center h-14">
+            <a href="https://www.ipo360.in" class="flex flex-col items-center justify-center w-full h-full text-slate-400 hover:text-brand transition">
+                <i class="fas fa-home text-lg mb-1"></i>
+                <span class="text-[9px] font-medium uppercase tracking-wide">Home</span>
+            </a>
+            <a href="https://www.ipo360.in/ipo" class="flex flex-col items-center justify-center w-full h-full text-slate-400 hover:text-brand transition">
+                <i class="fas fa-chart-line text-lg mb-1"></i>
+                <span class="text-[9px] font-medium uppercase tracking-wide">IPO</span>
+            </a>
+            <a href="https://www.ipo360.in/unlisted" class="flex flex-col items-center justify-center w-full h-full text-slate-400 hover:text-brand transition relative">
+                <i class="fas fa-layer-group text-lg mb-1"></i>
+                <span class="text-[9px] font-medium uppercase tracking-wide">Pre-IPO</span>
+            </a>
+            <a href="https://www.ipo360.in/allocate" class="flex flex-col items-center justify-center w-full h-full text-slate-400 hover:text-brand transition">
+                <i class="fas fa-tools text-lg mb-1"></i>
+                <span class="text-[9px] font-medium uppercase tracking-wide">Tools</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://www.ipo360.in/assets/js/jquery-validation/validation.min.js"></script>
+    
+    <script>
+        $(document).ready(function() {
+            
+            // Validate Contact Form
+            $("#contact-form").validate({
+                rules: {
+                    name: { required: true, minlength: 2 },
+                    phone: { required: true, minlength: 10, maxlength: 10 },
+                    email: { required: true, email: true },
+                    message: { required: true, minlength: 10 }
+                },
+                messages: {
+                    name: "Please enter your full name",
+                    phone: "Please enter a valid 10-digit number",
+                    email: "Please enter a valid email address",
+                    message: "Please write a message (at least 10 characters)"
+                },
+                errorElement: "span",
+                errorPlacement: function(error, element) {
+                    // Place error message directly after the input wrapper
+                    error.insertAfter(element.parent());
+                },
+                submitHandler: function(form) {
+                    const btn = $("#contact-button-form");
+                    btn.attr("disabled", true);
+                    btn.html(`<i class="fas fa-circle-notch fa-spin text-white"></i> <span class="ml-2">Sending...</span>`);
+                    form.submit();
+                }
+            });
+            
+        });
+    </script>
+</body>
+</html>
